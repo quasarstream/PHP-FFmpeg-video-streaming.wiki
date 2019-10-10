@@ -1,4 +1,3 @@
-# Open a File From Clouds
 You can open a file from a cloud by passing an array of cloud configuration to the `openFromCloud` method.
 
 ## Form a Cloud

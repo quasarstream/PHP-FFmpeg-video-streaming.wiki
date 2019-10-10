@@ -8,3 +8,4 @@ Welcome to the PHP-FFmpeg-video-streaming wiki! This project helps you to packag
 - Play your stream by passing a manifest to a player.
 - Enjoy it! :) 
 
+![schema](https://github.com/aminyazdanpanah/PHP-FFmpeg-video-streaming/blob/master/docs/schema.gif?raw=true "schema" )

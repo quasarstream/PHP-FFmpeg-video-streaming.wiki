@@ -40,3 +40,8 @@ $video->HLS()
     ->autoGenerateRepresentations([240, 144], [200, 100]) // You can also set the kilo bite rate of each video
     ->save('/var/www/media/videos/dash/test.m3u8');
 ```
+
+### Output From a Terminal:
+![transcoding](https://github.com/aminyazdanpanah/PHP-FFmpeg-video-streaming/blob/master/docs/transcoding.gif?raw=true "transcoding" )
+
+See **[Formats](https://github.com/PHP-FFMpeg/PHP-FFMpeg#formats)** for more information.
